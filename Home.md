@@ -74,4 +74,4 @@ public class QuickSort {
     }
 }
 </pre>
-<h2>Визуальное отображение</h2>
+
