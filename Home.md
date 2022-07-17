@@ -8,6 +8,30 @@ Welcome to the nix wiki!
 <p> В результате массивы будут делиться до тех пор, пока не останется один элемент, который потом отсортируется. </p>
 <h2> Сложность алгоритма </h2>
 <p> В среднем сортировка в Java выполняется за время O(n logn), причём точная скорость зависит от выбора опорного элемента. </p>
+<h2> Визуальное отображение </h2>
+<h3> Анализ алгоритма быстрой сортировки </h3>
+<p> Исходный массив: </p>
+
+![This is an image](http://java-master.com/wp-content/uploads/2017/06/1.png)
+<p> Выбор опорного элемента. В данном случае мы взяли первый элемент 3 </p>
+
+![This is an image](http://java-master.com/wp-content/uploads/2017/06/2.png)
+<p> Разбиваем массив на подмассивы: те, что больше 3 и те, что меньше 3 </p>
+
+![This is an image](http://java-master.com/wp-content/uploads/2017/06/3.png)
+<p> Проделаем то же самое с левым подмассивом </p>
+
+![This is an image](http://java-master.com/wp-content/uploads/2017/06/4.png)
+<p> Выбор опорного элемента </p>
+
+![This is an image](http://java-master.com/wp-content/uploads/2017/06/5.png)
+<p> Разбиение на подмассивы </p>
+
+![This is an image](http://java-master.com/wp-content/uploads/2017/06/6.png)
+<p> Выбираем опорный компонент и выполняем разбиение на подмассивы. Проделываем это, пока в подмассиве не останется один элемент. </p>
+
+![This is an image](http://java-master.com/wp-content/uploads/2017/06/7.png)
+<p> Левая часть отсортирована. То же делается и для правой части, начиная от опорного элемента 3. </p>
 <h2> Реализация на Java </h2>
 
 ```ruby
