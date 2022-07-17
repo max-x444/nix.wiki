@@ -9,9 +9,9 @@ Welcome to the nix wiki!
 <h2> Сложность алгоритма </h2>
 <p> В среднем сортировка в Java выполняется за время O(n logn), причём точная скорость зависит от выбора опорного элемента. </p>
 <h2> Реализация на Java </h2>
-```
+```ruby
 import java.util.Arrays;
-<p>
+
 public class QuickSort {
     public static void quickSort(int[] array, int low, int high) {
         // end execution if array length is 0
